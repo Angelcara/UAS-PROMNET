@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Product extends Model
+{
+    use HasFactory;
+    protected $fillable = [
+        'image',
+        'title',
+        'description',
+        'price',
+        'stock',
+        'kategori_id',
+        'kode_produk',
+    ];
+
+    public function kategori()
+    {
+        // Product hanya punya satu Kategori
+        return $this->belongsTo(kategori::class, 'kategori_id', 'id');
+    }
+}
