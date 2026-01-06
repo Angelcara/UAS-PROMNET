@@ -155,12 +155,10 @@
                                     Activity Log
                                 </a>
                                 <div class="dropdown-divider"></div>
-                                <form method="POST" action="{{ route('logout') }}">
-                                    @csrf
-                                    <button type="submit" class="btn btn-primary w-100">
-                                        Logout
-                                    </button>
-                                </form>
+                                <a class="dropdown-item" href="{{ route('well') }}>
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Logout
+                                </a>
 
                             </div>
                         </li>

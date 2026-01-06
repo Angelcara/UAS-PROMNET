@@ -101,7 +101,7 @@ public function update(Request $request, $id): RedirectResponse
         'description' => $request->description,
         'price'       => $request->price,
         'stock'       => $request->stock,
-        'kategori_id' => $request->kategori_id, // WAJIB ADA supaya kategori bisa diubah
+        'kategori_id' => $request->kategori_id,
     ];
 
     if ($request->hasFile('image')) {

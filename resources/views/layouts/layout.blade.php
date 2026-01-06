@@ -64,7 +64,7 @@
             <hr class="sidebar-divider d-none d-md-block">
 
             <li class="nav-item active">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="{{ route('well') }}">
                 <i class="bi bi-door-closed"></i>
                 <span>Logout</span></a>
             </li>

@@ -22,6 +22,10 @@ Route::get('/user', function () {
     return view('user.appuser', compact('products'));
 })->name('user');
 
+Route::get('/', function () {
+    return view('user.layoutuser');
+})->name('well');
+
 
 Route::get('/profile', [ProfileController::class, 'edit'
 ])->middleware('is_user');
@@ -29,7 +33,6 @@ Route::get('/profile', [ProfileController::class, 'edit'
 Route::get('/home', [ProfileController::class, 'index'
 ])->name('home');
 
-Route::get('logout', [AuthController::class, 'logout'])->name('logout');
 
 
 
@@ -92,9 +95,6 @@ Route::post('login', [AuthController::class, 'loginProcess'
 //logout
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
-Route::get('/use', function () {
-    return view('user.layoutuser');
-})->name('use.layoutuser');
 
 
 
